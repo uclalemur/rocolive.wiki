@@ -1,3 +1,0 @@
-### Building a 2 Wheeled Car
-
-An easy way to familiarize yourself with RoCo and it's interface is through building a car. If you haven't already, check out the docs on RoCo's Electrical and Code Interface to learn about how the interface works.
